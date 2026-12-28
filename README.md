@@ -1,3 +1,4 @@
+
 # MuJoCo Panda Stacking 
 
 A Franka Emika Panda arm stacks four 5 cm cubes into a tower in the MuJoCo simulator, using its own inverse kinematics and a task-level feedback loop.
@@ -5,7 +6,11 @@ A Franka Emika Panda arm stacks four 5 cm cubes into a tower in the MuJoCo simul
 ## Demo
 
 <!-- Drag your .mp4 onto this line in GitHub's web editor. GitHub inserts the video link for you. -->
-_Video coming soon._
+
+
+https://github.com/user-attachments/assets/2c1b8ecd-efca-4ce7-b336-86f6d50fce20
+
+
 
 ## Features
 
