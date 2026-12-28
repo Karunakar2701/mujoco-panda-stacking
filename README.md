@@ -1,4 +1,4 @@
-# Franka Cube Stacking (MuJoCo)
+# MuJoCo Panda Stacking 
 
 A Franka Emika Panda arm stacks four 5 cm cubes into a tower in the MuJoCo simulator, using its own inverse kinematics and a task-level feedback loop.
 
@@ -33,13 +33,27 @@ The IK step is `dq = J^T (J J^T + λ²I)^-1 e`, where `e` stacks the position an
 ## Requirements
 
 - Python 3 with `mujoco` and `numpy` (see `requirements.txt`)
-- Franka Emika Panda model from [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie), included in `franka_emika_panda/`
+- Franka Emika Panda model from [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie) (not included in this repo)
+
+### Set the robot model path
+
+`stack_scene.xml` uses absolute paths from the author's computer. **Change them before running.**
+
+1. Download the model:
+   ```bash
+   git clone https://github.com/google-deepmind/mujoco_menagerie.git
+   ```
+2. In `stack_scene.xml`, edit these two lines to point to your copy:
+   ```xml
+   <include file="/your/path/mujoco_menagerie/franka_emika_panda/panda.xml"/>
+   <compiler angle="radian" meshdir="/your/path/mujoco_menagerie/franka_emika_panda/assets"/>
+   ```
 
 ## Getting started
 
 ```bash
-git clone https://github.com/<your-username>/franka-cube-stacking.git
-cd franka-cube-stacking
+git clone https://github.com/<your-username>/mujoco-panda-stacking.git
+cd mujoco-panda-stacking
 pip install -r requirements.txt
 
 python stack_cubes.py               # with viewer
@@ -53,10 +67,9 @@ To use a different scene file, set `STACK_XML=/path/to/scene.xml`.
 ## Project structure
 
 ```
-franka-cube-stacking/
-├── stack_cubes.py     # IK, executor and stacking task
+mujoco-panda-stacking/
+├── panda_stacking.py     # IK, executor and stacking task
 ├── stack_scene.xml    # MuJoCo scene: robot, table, cubes
-├── franka_emika_panda/  # robot model and meshes (from MuJoCo Menagerie)
 ├── requirements.txt
 └── README.md
 ```
@@ -74,4 +87,4 @@ Built with [MuJoCo](https://github.com/google-deepmind/mujoco). The Franka Panda
 
 ## License
 
-The code is released under the MIT License. The robot model in `franka_emika_panda/` keeps its own license (see the `LICENSE` file in that folder).
+The code is released under the MIT License. The robot model from MuJoCo Menagerie keeps its own license.
