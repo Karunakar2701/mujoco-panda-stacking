@@ -30,6 +30,11 @@ For each cube (red, green, blue, yellow):
 
 The IK step is `dq = J^T (J J^T + λ²I)^-1 e`, where `e` stacks the position and rotation errors. Steps are capped in size and joint limits are enforced.
 
+## Requirements
+
+- Python 3 with `mujoco` and `numpy` (see `requirements.txt`)
+- Franka Emika Panda model from [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie), included in `franka_emika_panda/`
+
 ## Getting started
 
 ```bash
@@ -51,6 +56,7 @@ To use a different scene file, set `STACK_XML=/path/to/scene.xml`.
 franka-cube-stacking/
 ├── stack_cubes.py     # IK, executor and stacking task
 ├── stack_scene.xml    # MuJoCo scene: robot, table, cubes
+├── franka_emika_panda/  # robot model and meshes (from MuJoCo Menagerie)
 ├── requirements.txt
 └── README.md
 ```
@@ -64,8 +70,8 @@ franka-cube-stacking/
 
 ## Acknowledgements
 
-Built with [MuJoCo](https://github.com/google-deepmind/mujoco). The Franka Panda model is available in [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie).
+Built with [MuJoCo](https://github.com/google-deepmind/mujoco). The Franka Panda model comes from [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie).
 
 ## License
 
-The code is released under the MIT License. Third-party robot model files keep their own license.
+The code is released under the MIT License. The robot model in `franka_emika_panda/` keeps its own license (see the `LICENSE` file in that folder).
