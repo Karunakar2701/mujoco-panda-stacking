@@ -73,7 +73,7 @@ To use a different scene file, set `STACK_XML=/path/to/scene.xml`.
 
 ```
 mujoco-panda-stacking/
-├── panda_stacking.py     # IK, executor and stacking task
+├── stack_cubes.py     # IK, executor and stacking task
 ├── stack_scene.xml    # MuJoCo scene: robot, table, cubes
 ├── requirements.txt
 └── README.md
