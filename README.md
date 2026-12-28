@@ -52,7 +52,7 @@ The IK step is `dq = J^T (J J^T + λ²I)^-1 e`, where `e` stacks the position an
 ## Getting started
 
 ```bash
-git clone https://github.com/<your-username>/mujoco-panda-stacking.git
+git clone https://github.com/Karunakar2701/mujoco-panda-stacking.git
 cd mujoco-panda-stacking
 pip install -r requirements.txt
 
