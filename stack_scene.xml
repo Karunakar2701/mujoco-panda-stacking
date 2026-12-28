@@ -1,4 +1,11 @@
 <mujoco model="panda_stacking_scene">
+  <!--
+    SETUP: change the two paths below before running.
+    1. git clone https://github.com/google-deepmind/mujoco_menagerie.git
+    2. Replace /home/karunakar/.cache/robot_descriptions/mujoco_menagerie
+       with the location of your cloned mujoco_menagerie folder,
+       in BOTH the include line and the meshdir line.
+  -->
   <include file="/home/karunakar/.cache/robot_descriptions/mujoco_menagerie/franka_emika_panda/panda.xml"/>
 
   <!-- Absolute mesh path so this file works from any folder -->
